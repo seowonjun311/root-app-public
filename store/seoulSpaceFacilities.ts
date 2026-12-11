@@ -6736,7 +6736,7 @@ export const SEOUL_SPACE_FACILITIES:
     "spaceKind": "other",
     "longitude": null,
     "latitude": null,
-    "imageUrl": "https://www.seoullabor.or.kr/cmsdata/web_upload/erntreqst/R000540028/20210310/1615306958094G1GA5PIEMY41YT48VJNQW4LRM.jpg",
+    "imageUrl": "https://www.seoullabor.or.kr/cmsdata/web_upload/erntreqst/R000540028/20210310/1615306942991NXZLBXJ4ABFCLL5KATPIIWASB.jpg",
     "officialUrl": "https://www.seoullabor.or.kr/portal/shelterRent/selectShelterRentPlace.do?shelter_tab=R000540028",
     "reservationCount": 2,
     "reservations": [
@@ -7747,7 +7747,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S261110143321395969",
         "title": "서초4동 주민센터 3층 문화교실2",
-        "statusText": "예약마감",
+        "statusText": "접수종료",
         "majorCategory": "공간시설",
         "category": "강의실",
         "paidType": "유료",

@@ -5147,8 +5147,8 @@ export const SEOUL_SPACE_FACILITIES:
     "spaceKind": "hall",
     "longitude": 127.04382,
     "latitude": 37.64838,
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17684322517224ZG7HDTOWA8Z08NKQPU3INMU3",
-    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260115081052244393",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1768434457269WP4VGXS23YYP9UYP8A8IQ0VOT",
+    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260115084737505471",
     "reservationCount": 3,
     "reservations": [
       {
@@ -8546,7 +8546,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260227161621046667",
         "title": "양재살롱관 살롱세미나룸",
-        "statusText": "예약마감",
+        "statusText": "접수종료",
         "majorCategory": "공간시설",
         "category": "회의실",
         "paidType": "유료(요금안내문의)",
@@ -8770,8 +8770,8 @@ export const SEOUL_SPACE_FACILITIES:
     "spaceKind": "multipurpose",
     "longitude": 127.04153,
     "latitude": 37.54908,
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1778227539340SE7V6JQKWS4Z0WOH4PCCBBJDO",
-    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260508170539798720",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1785983267613J76J071QAHWVFO41UF9TBJONC",
+    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260806112708865022",
     "reservationCount": 24,
     "reservations": [
       {

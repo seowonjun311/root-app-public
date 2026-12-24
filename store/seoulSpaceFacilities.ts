@@ -46,7 +46,7 @@ export type SeoulSpaceFacility = {
 };
 
 export const SEOUL_SPACE_RESERVATION_COUNT =
-  590;
+  588;
 
 export const SEOUL_SPACE_FACILITY_COUNT =
   306;
@@ -678,15 +678,15 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S231102155211165423",
         "title": "[서울청년센터 강동] 소강의실 대관",
-        "statusText": "접수중",
+        "statusText": "안내중",
         "majorCategory": "공간시설",
         "category": "청년공간",
         "paidType": "무료",
         "targetText": "청년",
-        "receptionStartAt": "2026-11-23T10:00:00",
-        "receptionEndAt": "2026-12-28T23:59:00",
-        "useStartAt": "2026-11-16T00:00:00",
-        "useEndAt": "2026-12-31T00:00:00",
+        "receptionStartAt": "2027-01-01T00:01:00",
+        "receptionEndAt": "2027-01-28T00:02:00",
+        "useStartAt": "2027-01-01T00:00:00",
+        "useEndAt": "2027-01-31T00:00:00",
         "serviceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S231102155211165423",
         "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1719906822197ZLUJWA3IWN03DYLE1P059T26J",
         "telephone": "02-441-9383",
@@ -707,8 +707,8 @@ export const SEOUL_SPACE_FACILITIES:
     "spaceKind": "community",
     "longitude": 127.03609,
     "latitude": 37.62512,
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=174046085412887SAM01GCUDP7BRVLA0PA0NGO",
-    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S250225135330000151",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1740460982331BY3PRH56LY62Z20H6B08EFDFE",
+    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S250225135811325469",
     "reservationCount": 6,
     "reservations": [
       {
@@ -2499,8 +2499,8 @@ export const SEOUL_SPACE_FACILITIES:
     "spaceKind": "meetingRoom",
     "longitude": 127.08249215160433,
     "latitude": 37.54988439685433,
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1787623476648D12LFW0MS9RK3E4QD396B7MMS",
-    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260825110209914280",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795756058298Z5TAYKA5H4DWQOCW4BVFTA733",
+    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261127140110826568",
     "reservationCount": 2,
     "reservations": [
       {
@@ -2808,7 +2808,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260223170458069719",
         "title": "구로구 개봉2동 주민센터 3층 교육실 대관",
-        "statusText": "접수중",
+        "statusText": "예약마감",
         "majorCategory": "공간시설",
         "category": "강의실",
         "paidType": "무료",
@@ -2917,7 +2917,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260127090958755072",
         "title": "구로구 고척2동 주민센터 2층 회의실",
-        "statusText": "접수중",
+        "statusText": "접수종료",
         "majorCategory": "공간시설",
         "category": "회의실",
         "paidType": "무료",
@@ -2934,7 +2934,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260126174716668206",
         "title": "구로구 고척2동 주민센터 3층 2다목적실",
-        "statusText": "접수중",
+        "statusText": "접수종료",
         "majorCategory": "공간시설",
         "category": "다목적실",
         "paidType": "무료",
@@ -3052,9 +3052,9 @@ export const SEOUL_SPACE_FACILITIES:
     "spaceKind": "lectureRoom",
     "longitude": 126.89033063276314,
     "latitude": 37.487348304030654,
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17675942404697F798HI7YVYYVBY7Y01ISSMJ2",
-    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260105152334953913",
-    "reservationCount": 3,
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1770692862241QWL3JKEYH1H2IW6VPEU0RUG91",
+    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260210120710720593",
+    "reservationCount": 1,
     "reservations": [
       {
         "serviceId": "S260210120710720593",
@@ -3070,40 +3070,6 @@ export const SEOUL_SPACE_FACILITIES:
         "useEndAt": "2026-12-31T00:00:00",
         "serviceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260210120710720593",
         "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1770692862241QWL3JKEYH1H2IW6VPEU0RUG91",
-        "telephone": "02-2620-7407",
-        "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용◪ 유의사항\r\n- 예약 전 반드시 미리 연락주시기 바랍니다.(02-2620-7407)\r\n 주민센터 행사 및 자치프로그램 진행으로 예약이 불가능한 경우가 있습니다.(단체우선)\r\n- 주1회, 회당 1시간까지만 예약 가능 합니다.\r\n\r\n◪ 시설 개요\r\n- 위 치 : 서울시 구로구 디지털로31길 109(구로동)\r\n- 면 적 : 43㎡\r\n- 수용인원 : 15명\r\n- 비치장비 : 테이블, 의자 등\r\n- 주차장 : 없음\r\n\r\n◪ 개방 시간\r\n- 평일 10:00~17:00\r\n※ 단, 먼저 예약된 행사가 있을 경우 사용 불가하며 주민센터 행사가 있을 경우 예약이 취소될 수 있음.\r\n※ 장기적 독점 사용 불가합니다.\r\n※ 공휴일은 개방하지 않습니다.\r\n\r\n◪ 사용료\r\n- 무료\r\n\r\n◪ 사용료 납부 방법\r\n- 고지서 납부\r\n※ 이용승인 후 사용료 납부 방법 별도 안내\r\n\r\n◪ 이용 가능 행사\r\n- 각종 회의, 모임, 학습 등\r\n\r\n◪ 사용 자격\r\n- 시에 주민등록이 되어 있는 개인 및 주소지가 되어 있는 단체\r\n- 시에 주소지를 두고 있는 직장학교 등에 재직 또는 재학 중인 자\r\n※ 사용 당일 자격서류 확인(주민등록지, 사업장소재지, 재학여부 등)\r\n\r\n◪ 예약신청\r\n- 사용일 10일 전까지\r\n\r\n◪ 이용허가 : 심사(사용 목적 등 제한사항 검토)\r\n- 신청일로부터 3일 이내 통보\r\n※ 이용당일 서약서 제출 후 이용\r\n◪ 예약 취소\r\n- 취소기간 : 사용(예정)일로부터 3일전까지\r\n\r\n \r\n4. 주의사항\r\n❍ 사용허가 제외 및 취소대상\r\n- 시설 및 설비 등을 훼손할 우려가 있는 행사\r\n- 정치적인 행위 또는 종교 활동을 목적으로 하는 경우\r\n- 영리를 목적으로 하는 경우\r\n- 기타 공공질서와 선량한 풍속을 해할 우려가 있다고 인정되는 경우\r\n- 사용 목적을 위반하는 경우\r\n- 다른 시민의 안전유지를 위해 사용을 제한할 필요가 있다고 인정할 경우\r\n- 행위의 제한\r\n 흡연, 음주 또는 취식 행위\r\n 관리자의 허가 없는 촬영 행위\r\n 고성 및 난무 등 다른 시민에게 지장을 주는 행위\r\n❍ 선정방법 :심사(사용목적 등 제한사항 검토)\r\n- 개인과 개인 경합시 : 선착순\r\n- 개인과 단체 경합시 : 단체 우선\r\n- 단체와 단체 경합시 : 선착순\r\n❍ 기타 주의사항\r\n- 개방공간에 대하여 선량한 관리자로서의 주의의무를 다한다.\r\n (시설 파손행위, 음식물 반입, 취사 ․ 음주행위, 쓰레기 무단투기 금지)\r\n- 개방공간 사용시 정숙을 유지하며, 지나친 소음을 유발하지 아니한다.\r\n (고함, 고성방가 등 금지)\r\n- 설비 부착시 사전허가를 받으며, 사용시간 종료와 동시에 원상복구한다.\r\n- 사용기간 중 시설 또는 설비를 훼손하였을 때는 즉시 원상복구 또는 변상한다.\r\n- 기타 시설 관계자의 안내사항을 준수한다."
-      },
-      {
-        "serviceId": "S260105152656662010",
-        "title": "구로구 구로3동 주민센터 3층 2강의실",
-        "statusText": "접수종료",
-        "majorCategory": "공간시설",
-        "category": "강의실",
-        "paidType": "무료",
-        "targetText": "제한없음",
-        "receptionStartAt": "2026-01-01T10:00:00",
-        "receptionEndAt": "2026-12-18T00:00:00",
-        "useStartAt": "2026-01-01T00:00:00",
-        "useEndAt": "2026-12-24T00:00:00",
-        "serviceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260105152656662010",
-        "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1770693297162WJT4O6ETKPGYOYJADF2R7NZWN",
-        "telephone": "02-2620-7407",
-        "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용◪ 유의사항\r\n- 예약 전 반드시 미리 연락주시기 바랍니다.(02-2620-7407)\r\n 주민센터 행사 및 자치프로그램 진행으로 예약이 불가능한 경우가 있습니다.(단체우선)\r\n- 주1회, 회당 1시간까지만 예약 가능 합니다.\r\n\r\n◪ 시설 개요\r\n- 위 치 : 서울시 구로구 디지털로31길 109(구로동)\r\n- 면 적 : 43㎡\r\n- 수용인원 : 15명\r\n- 비치장비 : 테이블, 의자 등\r\n- 주차장 : 없음\r\n\r\n◪ 개방 시간\r\n- 평일 10:00~17:00\r\n※ 단, 먼저 예약된 행사가 있을 경우 사용 불가하며 주민센터 행사가 있을 경우 예약이 취소될 수 있음.\r\n※ 장기적 독점 사용 불가합니다.\r\n※ 공휴일은 개방하지 않습니다.\r\n\r\n◪ 사용료\r\n- 무료\r\n\r\n◪ 사용료 납부 방법\r\n- 고지서 납부\r\n※ 이용승인 후 사용료 납부 방법 별도 안내\r\n\r\n◪ 이용 가능 행사\r\n- 각종 회의, 모임, 학습 등\r\n\r\n◪ 사용 자격\r\n- 시에 주민등록이 되어 있는 개인 및 주소지가 되어 있는 단체\r\n- 시에 주소지를 두고 있는 직장학교 등에 재직 또는 재학 중인 자\r\n※ 사용 당일 자격서류 확인(주민등록지, 사업장소재지, 재학여부 등)\r\n\r\n◪ 예약신청\r\n- 사용일 10일 전까지\r\n\r\n◪ 이용허가 : 심사(사용 목적 등 제한사항 검토)\r\n- 신청일로부터 3일 이내 통보\r\n※ 이용당일 서약서 제출 후 이용\r\n◪ 예약 취소\r\n- 취소기간 : 사용(예정)일로부터 3일전까지\r\n\r\n \r\n4. 주의사항\r\n❍ 사용허가 제외 및 취소대상\r\n- 시설 및 설비 등을 훼손할 우려가 있는 행사\r\n- 정치적인 행위 또는 종교 활동을 목적으로 하는 경우\r\n- 영리를 목적으로 하는 경우\r\n- 기타 공공질서와 선량한 풍속을 해할 우려가 있다고 인정되는 경우\r\n- 사용 목적을 위반하는 경우\r\n- 다른 시민의 안전유지를 위해 사용을 제한할 필요가 있다고 인정할 경우\r\n- 행위의 제한\r\n 흡연, 음주 또는 취식 행위\r\n 관리자의 허가 없는 촬영 행위\r\n 고성 및 난무 등 다른 시민에게 지장을 주는 행위\r\n❍ 선정방법 :심사(사용목적 등 제한사항 검토)\r\n- 개인과 개인 경합시 : 선착순\r\n- 개인과 단체 경합시 : 단체 우선\r\n- 단체와 단체 경합시 : 선착순\r\n❍ 기타 주의사항\r\n- 개방공간에 대하여 선량한 관리자로서의 주의의무를 다한다.\r\n (시설 파손행위, 음식물 반입, 취사 ․ 음주행위, 쓰레기 무단투기 금지)\r\n- 개방공간 사용시 정숙을 유지하며, 지나친 소음을 유발하지 아니한다.\r\n (고함, 고성방가 등 금지)\r\n- 설비 부착시 사전허가를 받으며, 사용시간 종료와 동시에 원상복구한다.\r\n- 사용기간 중 시설 또는 설비를 훼손하였을 때는 즉시 원상복구 또는 변상한다.\r\n- 기타 시설 관계자의 안내사항을 준수한다."
-      },
-      {
-        "serviceId": "S260105152334953913",
-        "title": "구로구 구로3동 주민센터 4층 3강의실",
-        "statusText": "접수종료",
-        "majorCategory": "공간시설",
-        "category": "강의실",
-        "paidType": "무료",
-        "targetText": "제한없음",
-        "receptionStartAt": "2026-01-01T10:00:00",
-        "receptionEndAt": "2026-12-18T17:00:00",
-        "useStartAt": "2026-01-01T00:00:00",
-        "useEndAt": "2026-12-24T00:00:00",
-        "serviceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260105152334953913",
-        "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17675942404697F798HI7YVYYVBY7Y01ISSMJ2",
         "telephone": "02-2620-7407",
         "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용◪ 유의사항\r\n- 예약 전 반드시 미리 연락주시기 바랍니다.(02-2620-7407)\r\n 주민센터 행사 및 자치프로그램 진행으로 예약이 불가능한 경우가 있습니다.(단체우선)\r\n- 주1회, 회당 1시간까지만 예약 가능 합니다.\r\n\r\n◪ 시설 개요\r\n- 위 치 : 서울시 구로구 디지털로31길 109(구로동)\r\n- 면 적 : 43㎡\r\n- 수용인원 : 15명\r\n- 비치장비 : 테이블, 의자 등\r\n- 주차장 : 없음\r\n\r\n◪ 개방 시간\r\n- 평일 10:00~17:00\r\n※ 단, 먼저 예약된 행사가 있을 경우 사용 불가하며 주민센터 행사가 있을 경우 예약이 취소될 수 있음.\r\n※ 장기적 독점 사용 불가합니다.\r\n※ 공휴일은 개방하지 않습니다.\r\n\r\n◪ 사용료\r\n- 무료\r\n\r\n◪ 사용료 납부 방법\r\n- 고지서 납부\r\n※ 이용승인 후 사용료 납부 방법 별도 안내\r\n\r\n◪ 이용 가능 행사\r\n- 각종 회의, 모임, 학습 등\r\n\r\n◪ 사용 자격\r\n- 시에 주민등록이 되어 있는 개인 및 주소지가 되어 있는 단체\r\n- 시에 주소지를 두고 있는 직장학교 등에 재직 또는 재학 중인 자\r\n※ 사용 당일 자격서류 확인(주민등록지, 사업장소재지, 재학여부 등)\r\n\r\n◪ 예약신청\r\n- 사용일 10일 전까지\r\n\r\n◪ 이용허가 : 심사(사용 목적 등 제한사항 검토)\r\n- 신청일로부터 3일 이내 통보\r\n※ 이용당일 서약서 제출 후 이용\r\n◪ 예약 취소\r\n- 취소기간 : 사용(예정)일로부터 3일전까지\r\n\r\n \r\n4. 주의사항\r\n❍ 사용허가 제외 및 취소대상\r\n- 시설 및 설비 등을 훼손할 우려가 있는 행사\r\n- 정치적인 행위 또는 종교 활동을 목적으로 하는 경우\r\n- 영리를 목적으로 하는 경우\r\n- 기타 공공질서와 선량한 풍속을 해할 우려가 있다고 인정되는 경우\r\n- 사용 목적을 위반하는 경우\r\n- 다른 시민의 안전유지를 위해 사용을 제한할 필요가 있다고 인정할 경우\r\n- 행위의 제한\r\n 흡연, 음주 또는 취식 행위\r\n 관리자의 허가 없는 촬영 행위\r\n 고성 및 난무 등 다른 시민에게 지장을 주는 행위\r\n❍ 선정방법 :심사(사용목적 등 제한사항 검토)\r\n- 개인과 개인 경합시 : 선착순\r\n- 개인과 단체 경합시 : 단체 우선\r\n- 단체와 단체 경합시 : 선착순\r\n❍ 기타 주의사항\r\n- 개방공간에 대하여 선량한 관리자로서의 주의의무를 다한다.\r\n (시설 파손행위, 음식물 반입, 취사 ․ 음주행위, 쓰레기 무단투기 금지)\r\n- 개방공간 사용시 정숙을 유지하며, 지나친 소음을 유발하지 아니한다.\r\n (고함, 고성방가 등 금지)\r\n- 설비 부착시 사전허가를 받으며, 사용시간 종료와 동시에 원상복구한다.\r\n- 사용기간 중 시설 또는 설비를 훼손하였을 때는 즉시 원상복구 또는 변상한다.\r\n- 기타 시설 관계자의 안내사항을 준수한다."
       }
@@ -4146,7 +4112,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260729131735143087",
         "title": "노원구 상계8동 청소년놀터(투플)",
-        "statusText": "접수중",
+        "statusText": "예약마감",
         "majorCategory": "공간시설",
         "category": "다목적실",
         "paidType": "무료",
@@ -4621,30 +4587,13 @@ export const SEOUL_SPACE_FACILITIES:
       "강당",
       "회의실"
     ],
-    "spaceKind": "hall",
+    "spaceKind": "meetingRoom",
     "longitude": 127.02847,
     "latitude": 37.65649,
     "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1768465875376JTKXEHX6MKWVZRT4UUAMD72X1",
     "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260115152044473282",
     "reservationCount": 2,
     "reservations": [
-      {
-        "serviceId": "S260115154732069982",
-        "title": "도봉구 쌍문4동 주민센터 강당",
-        "statusText": "접수중",
-        "majorCategory": "공간시설",
-        "category": "강당",
-        "paidType": "유료(요금안내문의)",
-        "targetText": "제한없음",
-        "receptionStartAt": "2026-01-02T09:00:00",
-        "receptionEndAt": "2026-12-31T18:00:00",
-        "useStartAt": "2026-01-02T00:00:00",
-        "useEndAt": "2026-12-31T00:00:00",
-        "serviceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260115154732069982",
-        "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1768465307854UA6RDN1UO0X7G489VTI0W8SVW",
-        "telephone": "02-2091-5578",
-        "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용\r\n○ 시설 개요 \r\n- 위 치 : 서울 도봉구 시루봉로 62-7 (지하1층)\r\n- 면 적 : 175㎡\r\n- 수용인원 : 100명\r\n - 부대시설 : 책상, 의자 등\r\n\r\n○ 이용가능시간:\r\n- 수 : 14:00~18:00\r\n\r\n※ 그 외 이용가능시간은 전화 문의 요망\r\n※ 준비 및 마무리 시간 포함하여 1단체당 1일 4시간 이내\r\n※ 이용 시간은 월별, 자치회관 행사등에 따라 다를 수 있음(담당자 통화 후 최종 승인)\r\n\r\n  \r\n\r\n○ 이용 가능 행사 : 토론회, 동아리행사, 교육, 주민모임 등 주민공동체 활동\r\n\r\n  \r\n\r\n○ 이용절차\r\n- 예약접수 : 이용예정일 5일전까지\r\n- 이용허가 : 신청일로부터 3일 이내\r\n- 이용료 납부 : 허가일로부터 2일 이내\r\n- 시설이용 : 이용당일 서약서 제출 후 이용\r\n\r\n  \r\n\r\n○ 심사 및 이용허가: 유선상담 후 최종 승인\r\n\r\n  \r\n\r\n○ 선정방법 : 심사(사용목적 등 제한사항 검토)\r\n- 개인과 개인 경합시 : 선착순\r\n- 개인과 단체 경합시 : 단체 우선\r\n- 단체와 단체 경합시 : 선착순\r\n\r\n  \r\n\r\n○ 이용료 : 25,000원/(기본)2시간 \r\n- 기본 2시간 초과 사용시 초과 1시간마다 기준금액의 50% 가산\r\n- 이용허가일로부터 2일 이내에 이용료를 납부하지 않는 경우, 허가 취소 가능\r\n\r\n  \r\n\r\n○ 이용료 납부: 사용 허가 후 입금계좌 안내\r\n\r\n\r\n○ 교통편\r\n\r\n - 지하철 4호선 쌍문역 2번출구에서 전방 30m 마을버스정류장에서 07번 승차 : 세그루학원 하차\r\n - 지하철 1호선 창동역 2번출구에서 북부교육청방향으로(길건너지 마시고) 1157번 승차  : 세그루학원 하차\r\n※ 주차공간이 많이 부족하오니 가능한 한 대중교통을 이용해 주시기 바랍니다.\r\n\r\n  \r\n\r\n○ 문의처 : 쌍문4동 주민센터 담당(02-2091-5578) \r\n\r\n  \r\n\r\n★ 기타 기재되지 않은 사항에 대해서는 서울특별시 도봉구 주민자치회 및 자치회관 설치운영에 관한 조례 및 동조례 시행규칙 등에 의거하여 처리함\r\n4. 주의사항\r\n○ 이용 제한 및 취소\r\n- 정치적인 행위를 목적으로 하는 경우\r\n- 종교활동을 목적으로 하는 경우\r\n- 영리를 목적으로 하는 경우\r\n- 기타 공공질서와 선량한 미풍양속을 해할 우려가 있다고 인정되는 경우\r\n- 사용목적을 위반하거나 사용료를 지정기일까지 납부하지 않는 경우\r\n- 기타 다른 시민의 안전 및 시설물 유지상 사용을 제한할 필요가 있다고 인정할 경우\r\n\r\n  \r\n\r\n○ 이용료 반환 (제1항과 제2항의 경우 관련 법령에 따른 이자액을 가산하여 반환)\r\n- 천재지변 등 불가항력의 사유로 인하여 이용이 취소된 경우 전액 반환\r\n- 시설의 귀책사유로 인하여 이용이 취소된 경우 전액 반환\r\n- 본인 취소시 : 사용일 2일전 사용료의 90%, 1일전 사용료의 80% (사용취소일로부터 7일이내 반환)"
-      },
       {
         "serviceId": "S260115152044473282",
         "title": "도봉구 쌍문4동 주민센터 회의실(3층)",
@@ -4661,6 +4610,23 @@ export const SEOUL_SPACE_FACILITIES:
         "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1768465875376JTKXEHX6MKWVZRT4UUAMD72X1",
         "telephone": "02-2091-5578",
         "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용\r\n○ 시설 개요\r\n- 위  치 : 서울 도봉구 시루봉로 62-7 (쌍문동 59-7)\r\n- 면  적 : 66㎡\r\n- 수용인원 : 20명\r\n- 부대시설 : 책상, 의자 등\r\n\r\n○ 이용가능시간: 전화로 문의 요망\r\n ※ 준비 및 마무리 시간 포함하여 1단체당 1일 4시간 이내\r\n※ 이용 시간은 월별, 자치회관 행사등에 따라 다를 수 있음\r\n\r\n○ 이용 가능 행사 : 토론회, 동아리행사, 교육, 주민모임 등 주민공동체 활동\r\n\r\n○ 이용절차\r\n- 예약접수 : 이용예정일 5일전까지 (반드시 전화로 문의)\r\n- 이용허가 : 신청일로부터 3일 이내\r\n- 이용료 납부 : 허가일로부터 2일 이내\r\n- 시설이용 : 이용당일 서약서 제출 후 이용\r\n\r\n○ 심사 및 이용허가: 유선 상담 후 최종 승인\r\n\r\n○ 선정방법 : 심사(사용목적 등 제한사항 검토)\r\n- 개인과 개인 경합시 : 선착순\r\n- 개인과 단체 경합시 : 단체 우선\r\n- 단체와 단체 경합시 : 선착순\r\n\r\n○ 이용료 : 25,000원/(기본)2시간 \r\n- 기본 2시간 초과 사용시 초과 1시간마다 기준금액의 50% 가산\r\n- 이용허가일로부터 2일 이내에 이용료를 납부하지 않는 경우, 허가 취소 가능\r\n\r\n○ 이용료 납부: 사용 허가 후 입금계좌 안내\r\n\r\n○ 교통편\r\n\r\n- 지하철 4호선 쌍문역 2번출구에서 전방 30m 마을버스정류장에서 07번 승차 : 세그루학원 하차\r\n- 지하철 1호선 창동역 2번출구에서 북부교육청방향으로(길건너지 마시고) 1157번 승차 : 세그루학원 하차\r\n ※ 주차공간이 많이 부족하오니 가능한 한 대중교통을 이용해 주시기 바랍니다.\r\n\r\n ○ 문의처 : 쌍문4동 주민센터 담당자 (02-2091-5578)\r\n\r\n★ 기타 기재되지 않은 사항에 대해서는서울특별시 도봉구 주민자치회 및 자치회관 설치운영에 관한 조례 및 동조례 시행규칙 등에 의거하여 처리함\r\n4. 주의사항\r\n○ 이용 제한 및 취소\r\n- 정치적인 행위를 목적으로 하는 경우\r\n- 종교활동을 목적으로 하는 경우\r\n- 영리를 목적으로 하는 경우\r\n- 기타 공공질서와 선량한 미풍양속을 해할 우려가 있다고 인정되는 경우\r\n- 사용목적을 위반하거나 사용료를 지정기일까지 납부하지 않는 경우\r\n- 기타 다른 주민의 안전 및 시설물 유지상 사용을 제한할 필요가 있다고 인정할 경우\r\n\r\n ○ 이용료 반환 (제1항과 제2항의 경우 관련 법령에 따른 이자액을 가산하여 반환)\r\n- 천재지변 등 불가항력의 사유로 인하여 이용이 취소된 경우 전액 반환\r\n- 시설의 귀책사유로 인하여 이용이 취소된 경우 전액 반환\r\n- 본인 취소시 : 사용일 2일전 사용료의 90%, 1일전 사용료의 80% (사용취소일로부터 7일이내 반환)"
+      },
+      {
+        "serviceId": "S260115154732069982",
+        "title": "도봉구 쌍문4동 주민센터 강당",
+        "statusText": "예약마감",
+        "majorCategory": "공간시설",
+        "category": "강당",
+        "paidType": "유료(요금안내문의)",
+        "targetText": "제한없음",
+        "receptionStartAt": "2026-01-02T09:00:00",
+        "receptionEndAt": "2026-12-31T18:00:00",
+        "useStartAt": "2026-01-02T00:00:00",
+        "useEndAt": "2026-12-31T00:00:00",
+        "serviceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260115154732069982",
+        "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1768465307854UA6RDN1UO0X7G489VTI0W8SVW",
+        "telephone": "02-2091-5578",
+        "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용\r\n○ 시설 개요 \r\n- 위 치 : 서울 도봉구 시루봉로 62-7 (지하1층)\r\n- 면 적 : 175㎡\r\n- 수용인원 : 100명\r\n - 부대시설 : 책상, 의자 등\r\n\r\n○ 이용가능시간:\r\n- 수 : 14:00~18:00\r\n\r\n※ 그 외 이용가능시간은 전화 문의 요망\r\n※ 준비 및 마무리 시간 포함하여 1단체당 1일 4시간 이내\r\n※ 이용 시간은 월별, 자치회관 행사등에 따라 다를 수 있음(담당자 통화 후 최종 승인)\r\n\r\n  \r\n\r\n○ 이용 가능 행사 : 토론회, 동아리행사, 교육, 주민모임 등 주민공동체 활동\r\n\r\n  \r\n\r\n○ 이용절차\r\n- 예약접수 : 이용예정일 5일전까지\r\n- 이용허가 : 신청일로부터 3일 이내\r\n- 이용료 납부 : 허가일로부터 2일 이내\r\n- 시설이용 : 이용당일 서약서 제출 후 이용\r\n\r\n  \r\n\r\n○ 심사 및 이용허가: 유선상담 후 최종 승인\r\n\r\n  \r\n\r\n○ 선정방법 : 심사(사용목적 등 제한사항 검토)\r\n- 개인과 개인 경합시 : 선착순\r\n- 개인과 단체 경합시 : 단체 우선\r\n- 단체와 단체 경합시 : 선착순\r\n\r\n  \r\n\r\n○ 이용료 : 25,000원/(기본)2시간 \r\n- 기본 2시간 초과 사용시 초과 1시간마다 기준금액의 50% 가산\r\n- 이용허가일로부터 2일 이내에 이용료를 납부하지 않는 경우, 허가 취소 가능\r\n\r\n  \r\n\r\n○ 이용료 납부: 사용 허가 후 입금계좌 안내\r\n\r\n\r\n○ 교통편\r\n\r\n - 지하철 4호선 쌍문역 2번출구에서 전방 30m 마을버스정류장에서 07번 승차 : 세그루학원 하차\r\n - 지하철 1호선 창동역 2번출구에서 북부교육청방향으로(길건너지 마시고) 1157번 승차  : 세그루학원 하차\r\n※ 주차공간이 많이 부족하오니 가능한 한 대중교통을 이용해 주시기 바랍니다.\r\n\r\n  \r\n\r\n○ 문의처 : 쌍문4동 주민센터 담당(02-2091-5578) \r\n\r\n  \r\n\r\n★ 기타 기재되지 않은 사항에 대해서는 서울특별시 도봉구 주민자치회 및 자치회관 설치운영에 관한 조례 및 동조례 시행규칙 등에 의거하여 처리함\r\n4. 주의사항\r\n○ 이용 제한 및 취소\r\n- 정치적인 행위를 목적으로 하는 경우\r\n- 종교활동을 목적으로 하는 경우\r\n- 영리를 목적으로 하는 경우\r\n- 기타 공공질서와 선량한 미풍양속을 해할 우려가 있다고 인정되는 경우\r\n- 사용목적을 위반하거나 사용료를 지정기일까지 납부하지 않는 경우\r\n- 기타 다른 시민의 안전 및 시설물 유지상 사용을 제한할 필요가 있다고 인정할 경우\r\n\r\n  \r\n\r\n○ 이용료 반환 (제1항과 제2항의 경우 관련 법령에 따른 이자액을 가산하여 반환)\r\n- 천재지변 등 불가항력의 사유로 인하여 이용이 취소된 경우 전액 반환\r\n- 시설의 귀책사유로 인하여 이용이 취소된 경우 전액 반환\r\n- 본인 취소시 : 사용일 2일전 사용료의 90%, 1일전 사용료의 80% (사용취소일로부터 7일이내 반환)"
       }
     ]
   },
@@ -4685,7 +4651,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260121112726839325",
         "title": "도봉구 창2동 다목적강의실-1 (1층)",
-        "statusText": "접수중",
+        "statusText": "예약마감",
         "majorCategory": "공간시설",
         "category": "강의실",
         "paidType": "유료(요금안내문의)",
@@ -4702,7 +4668,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260121134852607557",
         "title": "도봉구 창2동 주민센터 다목적강의실-2 (1층)",
-        "statusText": "접수중",
+        "statusText": "예약마감",
         "majorCategory": "공간시설",
         "category": "강의실",
         "paidType": "유료(요금안내문의)",
@@ -4719,7 +4685,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260121135346405333",
         "title": "도봉구 창2동 주민센터 다목적회의실 (4층)",
-        "statusText": "접수중",
+        "statusText": "예약마감",
         "majorCategory": "공간시설",
         "category": "강의실",
         "paidType": "유료(요금안내문의)",
@@ -4997,8 +4963,8 @@ export const SEOUL_SPACE_FACILITIES:
     "spaceKind": "studio",
     "longitude": 127.04875385874352,
     "latitude": 37.65313238883252,
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1686898091180IIXDTX9XASN27OTCA5FUC2USF",
-    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230616154734913273",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1686895964961V1NJ77QG92ACMVUXDGL5CQAFB",
+    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230616151245305514",
     "reservationCount": 3,
     "reservations": [
       {
@@ -5989,7 +5955,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260102133601237884",
         "title": "마포구 도시공원 촬영허가",
-        "statusText": "접수중",
+        "statusText": "예약마감",
         "majorCategory": "공간시설",
         "category": "녹화장소",
         "paidType": "유료(요금안내문의)",
@@ -7303,7 +7269,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260210200344801715",
         "title": "서초구 반포2동 주민센터 대강당",
-        "statusText": "접수중",
+        "statusText": "예약마감",
         "majorCategory": "공간시설",
         "category": "강당",
         "paidType": "유료",
@@ -8991,8 +8957,8 @@ export const SEOUL_SPACE_FACILITIES:
     "spaceKind": "multipurpose",
     "longitude": 127.04153,
     "latitude": 37.54908,
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1786330353102HT3SLLJ0PZMQ1EVKBCXYXZJ4H",
-    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260810115201443502",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1778227539340SE7V6JQKWS4Z0WOH4PCCBBJDO",
+    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260508170539798720",
     "reservationCount": 24,
     "reservations": [
       {
@@ -13966,8 +13932,8 @@ export const SEOUL_SPACE_FACILITIES:
     "spaceKind": "meetingRoom",
     "longitude": 126.97783,
     "latitude": 37.56632,
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1766707967331NN2DTMP8LHAUMMH79KUMK0KS5",
-    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251224133611576357",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17667091949794DH80X98M96UVMERJ86VR4S6C",
+    "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251226093154013408",
     "reservationCount": 2,
     "reservations": [
       {
@@ -14079,7 +14045,7 @@ export const SEOUL_SPACE_FACILITIES:
       {
         "serviceId": "S260610191933085564",
         "title": "신당동주민센터 5층 배움누리2(소강당)",
-        "statusText": "접수중",
+        "statusText": "예약마감",
         "majorCategory": "공간시설",
         "category": "다목적실",
         "paidType": "유료(요금안내문의)",

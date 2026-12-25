@@ -42,7 +42,7 @@ export type SeoulCampingFacility = {
 };
 
 export const SEOUL_CAMPING_RESERVATION_COUNT =
-  33;
+  37;
 
 export const SEOUL_CAMPING_FACILITY_COUNT =
   3;
@@ -498,7 +498,7 @@ export const SEOUL_CAMPING_FACILITIES:
     "latitude": 37.56473716331784,
     "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795867949994H3J7E6U9Y7834JMD3BD92TSR2",
     "officialUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261128210951692461",
-    "reservationCount": 4,
+    "reservationCount": 8,
     "reservations": [
       {
         "serviceId": "S261128211454265988",
@@ -557,6 +557,66 @@ export const SEOUL_CAMPING_FACILITIES:
         "useEndAt": "2026-12-31T00:00:00",
         "reservationUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261128211819306440",
         "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795868428296RFUH1WJ7VCBB33A1A8UND411P",
+        "telephone": "",
+        "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용\n\n4. 주의사항"
+      },
+      {
+        "serviceId": "S261225172049477871",
+        "title": "마포 반려동물 캠핑장(27. 1월)-대형견데크(마포구)",
+        "statusText": "안내중",
+        "paidType": "유료(요금안내문의)",
+        "targetText": "제한없음",
+        "receptionStartAt": "2026-12-26T11:00:00",
+        "receptionEndAt": "2027-01-30T18:00:00",
+        "useStartAt": "2026-12-26T00:00:00",
+        "useEndAt": "2027-01-31T00:00:00",
+        "reservationUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261225172049477871",
+        "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17981869202935X0FT3UPQ3YCKOX2IPJ04T12H",
+        "telephone": "",
+        "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용\n\n4. 주의사항"
+      },
+      {
+        "serviceId": "S261225170842714910",
+        "title": "마포 반려동물 캠핑장(27. 1월)-대형견데크(전지역)",
+        "statusText": "안내중",
+        "paidType": "유료(요금안내문의)",
+        "targetText": "제한없음",
+        "receptionStartAt": "2026-12-26T11:00:00",
+        "receptionEndAt": "2027-01-30T18:00:00",
+        "useStartAt": "2026-12-26T00:00:00",
+        "useEndAt": "2027-01-31T00:00:00",
+        "reservationUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261225170842714910",
+        "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=179818628310331XW7GJSF9R0IKBC8LZ9U881F",
+        "telephone": "",
+        "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용\n\n4. 주의사항"
+      },
+      {
+        "serviceId": "S261225172759228738",
+        "title": "마포 반려동물 캠핑장(27. 1월)-중소형견데크(마포구)",
+        "statusText": "안내중",
+        "paidType": "유료(요금안내문의)",
+        "targetText": "제한없음",
+        "receptionStartAt": "2026-12-26T11:00:00",
+        "receptionEndAt": "2027-01-30T18:00:00",
+        "useStartAt": "2026-12-26T00:00:00",
+        "useEndAt": "2027-01-31T00:00:00",
+        "reservationUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261225172759228738",
+        "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1798187365670RBVCLI7UUQUFJYHH0WCVKAMUY",
+        "telephone": "",
+        "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용\n\n4. 주의사항"
+      },
+      {
+        "serviceId": "S261225172431271891",
+        "title": "마포 반려동물 캠핑장(27. 1월)-중소형견데크(전지역)",
+        "statusText": "안내중",
+        "paidType": "유료(요금안내문의)",
+        "targetText": "제한없음",
+        "receptionStartAt": "2026-12-26T11:00:00",
+        "receptionEndAt": "2027-01-30T18:00:00",
+        "useStartAt": "2026-12-26T00:00:00",
+        "useEndAt": "2027-01-31T00:00:00",
+        "reservationUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261225172431271891",
+        "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1798187122555FYVK2MDFEYTQ5J94XY59U5524",
         "telephone": "",
         "detailText": "1. 공공시설 예약서비스 이용시 필수 준수사항모든 서비스의 이용은 담당 기관의 규정에 따릅니다. 각 시설의 규정 및 허가조건을 반드시 준수하여야 합니다.각 관리기관의 시설물과 부대시설을 이용함에 있어 담당자들과 협의 후 사용합니다.각 관리기관의 사고 발생시 서울시청에서는 어떠한 책임도 지지않습니다.시설이용료 납부는 각 관리기관에서 규정에 준 합니다.본 사이트와 각 관리기관의 규정을 위반할시에는 시설이용 취소 및 시설이용 불허의 조치를 취할 수 있습니다.접수시간을 기준으로 브라우저에서 새로고침을 하면 변경된 정보를 볼 수 있습니다.2. 시설예약비회원일 경우에는 실명 확인을 통하여 사용하실 수 있으며 서울시 통합 회원에 가입 하시게 되면 서울시에서 제공하는 다양하고 많은 혜택을 받으실 수 있습니다.3. 상세내용\n\n4. 주의사항"
       }

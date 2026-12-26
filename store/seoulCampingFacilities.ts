@@ -563,7 +563,7 @@ export const SEOUL_CAMPING_FACILITIES:
       {
         "serviceId": "S261225172049477871",
         "title": "마포 반려동물 캠핑장(27. 1월)-대형견데크(마포구)",
-        "statusText": "안내중",
+        "statusText": "접수중",
         "paidType": "유료(요금안내문의)",
         "targetText": "제한없음",
         "receptionStartAt": "2026-12-26T11:00:00",
@@ -578,7 +578,7 @@ export const SEOUL_CAMPING_FACILITIES:
       {
         "serviceId": "S261225170842714910",
         "title": "마포 반려동물 캠핑장(27. 1월)-대형견데크(전지역)",
-        "statusText": "안내중",
+        "statusText": "접수중",
         "paidType": "유료(요금안내문의)",
         "targetText": "제한없음",
         "receptionStartAt": "2026-12-26T11:00:00",
@@ -593,7 +593,7 @@ export const SEOUL_CAMPING_FACILITIES:
       {
         "serviceId": "S261225172759228738",
         "title": "마포 반려동물 캠핑장(27. 1월)-중소형견데크(마포구)",
-        "statusText": "안내중",
+        "statusText": "접수중",
         "paidType": "유료(요금안내문의)",
         "targetText": "제한없음",
         "receptionStartAt": "2026-12-26T11:00:00",
@@ -608,7 +608,7 @@ export const SEOUL_CAMPING_FACILITIES:
       {
         "serviceId": "S261225172431271891",
         "title": "마포 반려동물 캠핑장(27. 1월)-중소형견데크(전지역)",
-        "statusText": "안내중",
+        "statusText": "접수중",
         "paidType": "유료(요금안내문의)",
         "targetText": "제한없음",
         "receptionStartAt": "2026-12-26T11:00:00",
